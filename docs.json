@@ -42,7 +42,7 @@
               "inbound-shipping/overview",
               "inbound-shipping/self-load-in",
               "inbound-shipping/warehouse",
-              "inbound-shipping/loading-dock",
+              "inbound-shipping/show-site",
               "inbound-shipping/fedex-office"
             ]
           },
@@ -52,7 +52,7 @@
               "outbound-shipping/overview",
               "outbound-shipping/self-load-out",
               "outbound-shipping/warehouse",
-              "outbound-shipping/loading-dock",
+              "outbound-shipping/show-site",
               "outbound-shipping/fedex-office"
             ]
           },
