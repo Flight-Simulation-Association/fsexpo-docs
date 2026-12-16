@@ -102,6 +102,11 @@
     }
   },
   "description": "Logistics information for FlightSimExpo partners.",
+  "seo": {
+    "metatags": {
+      "robots": "noindex"
+    }
+  },
   "background": {
     "decoration": "grid"
   }
